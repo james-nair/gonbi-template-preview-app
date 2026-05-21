@@ -3,6 +3,9 @@
 # [submodule "template-repos/template-agency"]
 #     path = template-repos/template-agency
 #     url = https://github.com/YOUR_ORG/template-agency.git
+[submodule "packages/shared"]
+	path = packages/shared
+	url = https://github.com/james-nair/gonbi-template-shared.git
 [submodule "template-repos/template-agency"]
 	path = template-repos/template-agency
 	url = https://github.com/james-nair/gonbi-template-agency.git
