@@ -1,0 +1,23 @@
+# Template submodules — add each template repo here after creating it on GitHub.
+# Example:
+# [submodule "template-repos/template-agency"]
+#     path = template-repos/template-agency
+#     url = https://github.com/YOUR_ORG/template-agency.git
+[submodule "template-repos/template-agency"]
+	path = template-repos/template-agency
+	url = https://github.com/james-nair/gonbi-template-agency.git
+[submodule "template-repos/template-corporate"]
+	path = template-repos/template-corporate
+	url = https://github.com/james-nair/gonbi-template-corporate.git
+[submodule "template-repos/template-food-beverage"]
+	path = template-repos/template-food-beverage
+	url = https://github.com/james-nair/gonbi-template-food-beverage.git
+[submodule "template-repos/template-portfolio"]
+	path = template-repos/template-portfolio
+	url = https://github.com/james-nair/gonbi-template-portfolio.git
+[submodule "template-repos/template-saas"]
+	path = template-repos/template-saas
+	url = https://github.com/james-nair/gonbi-template-saas.git
+[submodule "template-repos/template-services"]
+	path = template-repos/template-services
+	url = https://github.com/james-nair/gonbi-template-services.git
