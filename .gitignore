@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+dist/
+.turbo/
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+.pnpm-age-cache.json
+
+#claude
+settings.local.json
